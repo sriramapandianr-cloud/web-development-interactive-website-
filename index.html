@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Runet Rising — A History of the Internet in Russia</title>
+  <meta name="description"
+    content="A six-chapter history of Runet, the Russian internet, from the first Soviet networks to today's regulated, mobile-first web.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="home">
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__fill"></div>
+  </div>
+  <a class="skip-link" href="#main" data-testid="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html" data-testid="brand-link">
+        <span class="brand__mark" aria-hidden="true"><span class="sq"></span><span class="dot"></span></span>
+        <span class="brand__text">Runet Rising<small>History of the Russian internet</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+        data-testid="nav-toggle">
+        <span class="nav__toggle-icon"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <ul class="nav__list" id="primary-nav">
+        <li><a class="nav__link" href="index.html" aria-current="page" data-testid="nav-home">Home</a></li>
+        <li><a class="nav__link" href="origins.html" data-testid="nav-origins">Origins</a></li>
+        <li><a class="nav__link" href="commercial.html" data-testid="nav-commercial">Commercial</a></li>
+        <li><a class="nav__link" href="social.html" data-testid="nav-social">Social</a></li>
+        <li><a class="nav__link" href="mobile.html" data-testid="nav-mobile">Mobile</a></li>
+        <li><a class="nav__link" href="commerce.html" data-testid="nav-commerce">Commerce</a></li>
+        <li><a class="nav__link" href="regulation.html" data-testid="nav-regulation">Regulation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <span class="hero__ghost" aria-hidden="true" data-parallax="-0.06">.RU</span>
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__kicker eyebrow">CM1040 Web Development — Coursework</p>
+          <h1 class="hero__title">
+            <span class="line"><span class="line__inner">Runet</span></span>
+            <span class="line"><span class="line__inner">Rising</span></span>
+          </h1>
+          <p class="hero__sub">From a single modem link at a Moscow physics institute to one of the largest online
+            populations on Earth — the story of the Russian internet, told in six chapters.</p>
+          <div class="hero__meta">
+            <a class="btn" href="origins.html" data-testid="hero-start-button">Start with chapter one <span
+                aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#chapters" data-testid="hero-chapters-link">Browse chapters</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="stamp" aria-hidden="true"><b>6</b><span>Chapters</span></div>
+          <div class="hero__frame">
+            <img src="images/hero-home.webp"
+              alt="Abstract illustration of a glowing network of connected nodes over Russia, evoking the shape of a growing internet."
+              width="1536" height="1024" data-parallax="0.12">
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#story" data-testid="hero-scroll-link">Scroll</a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group"><span>Runet</span><span>Рунет</span><span>Relcom 1990</span><span>.RU
+            1994</span><span>Yandex 1997</span><span>VK 2006</span><span>4G 2012</span><span>Sovereign Runet 2019</span>
+        </div>
+        <div class="marquee__group"><span>Runet</span><span>Рунет</span><span>Relcom 1990</span><span>.RU
+            1994</span><span>Yandex 1997</span><span>VK 2006</span><span>4G 2012</span><span>Sovereign Runet 2019</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="chapter-index reveal" aria-label="Chapter index">
+      <span class="chapter-index__label">Jump to a chapter</span>
+      <ol class="chapter-index__list">
+        <li><a href="origins.html" data-testid="index-link-origins"><b>01</b> Origins</a></li>
+        <li><a href="commercial.html" data-testid="index-link-commercial"><b>02</b> Commercial</a></li>
+        <li><a href="social.html" data-testid="index-link-social"><b>03</b> Social</a></li>
+        <li><a href="mobile.html" data-testid="index-link-mobile"><b>04</b> Mobile</a></li>
+        <li><a href="commerce.html" data-testid="index-link-commerce"><b>05</b> Commerce</a></li>
+        <li><a href="regulation.html" data-testid="index-link-regulation"><b>06</b> Regulation</a></li>
+      </ol>
+    </nav>
+
+    <section class="section section--tight reveal" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <h2 class="sr-only" id="story-heading">The story in brief</h2>
+        <p class="lede">Runet grew from a single e-mail link between a Moscow physics institute and a university in
+          Helsinki into one of the largest national internets on Earth all inside a single human lifetime. It began with
+          Soviet-era research networks and the 1990 launch of Relcom, ran through a commercial boom built specifically
+          for the Cyrillic alphabet, was reshaped by home-grown social networks and messaging apps that out-competed
+          their Western rivals on their own turf, and gave rise to marketplaces and branchless banks that turned online
+          shopping and finance into a distinctly Russian industry. Over the past decade that same network has come under
+          an increasingly deliberate programme of state regulation and infrastructure control. This site tells that
+          story in six chapters origins, commercial growth, social culture, mobile access, e-commerce and regulation
+          and every fact, statistic and timeline entry on every page is rendered live in the browser from its own
+          hand-written and validated JSON data file, not hard-coded into the HTML.</p>
+        <div class="stats" id="home-stats" data-testid="home-stats"></div>
+        <template id="tpl-stat">
+          <div class="stat reveal tilt tilt-soft" data-testid="stat-{{key}}">
+            <span class="stat__value" data-count="{{numeric}}" data-testid="stat-value-{{key}}">{{value}}</span>
+            <span class="stat__label">{{label}}</span>
+          </div>
+        </template>
+      </div>
+    </section>
+
+    <section class="manifesto reveal" aria-label="Manifesto">
+      <div class="container">
+        <div class="manifesto__item">
+          <span class="manifesto__num" aria-hidden="true">01</span>
+          <p class="manifesto__text">A network built first for <em>science</em>, then for everyone</p>
+        </div>
+        <div class="manifesto__item">
+          <span class="manifesto__num" aria-hidden="true">02</span>
+          <p class="manifesto__text">A web written in <em>Cyrillic</em>, on its own terms</p>
+        </div>
+        <div class="manifesto__item">
+          <span class="manifesto__num" aria-hidden="true">03</span>
+          <p class="manifesto__text">From <em>open</em> frontier to governed space — in thirty years</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="chapters" aria-labelledby="chapters-heading">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Read in order, or jump ahead</p>
+          <h2 class="section-title" id="chapters-heading">The six chapters</h2>
+        </div>
+        <div class="data-errors" id="data-errors" role="alert" hidden>
+          <h3>Data validation notice</h3>
+          <ul></ul>
+        </div>
+        <div class="chapters" id="chapters-grid" data-testid="chapters-grid"></div>
+        <template id="tpl-chapter-card">
+          <a class="chapter-card tilt reveal" href="{{slug}}.html" data-testid="chapter-card-{{slug}}">
+            <span class="chapter-card__media"><img src="{{image}}" alt="" loading="lazy" width="1536"
+                height="1024"></span>
+            <span class="chapter-card__num" aria-hidden="true">{{num}}</span>
+            <span class="chapter-card__body">
+              <span class="chapter-card__period">{{period}}</span>
+              <span class="chapter-card__title">{{title}}</span>
+              <span class="chapter-card__desc">{{tagline}}</span>
+              <span class="chapter-card__cta">Read chapter {{num}} <span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </template>
+      </div>
+    </section>
+
+    <section class="section section--tight reveal" aria-labelledby="sources-heading">
+      <div class="container">
+        <h2 class="section-title section-title--sources" id="sources-heading">Site-wide sources</h2>
+        <ul class="sources__list">
+          <li class="sources__item"><a href="https://en.wikipedia.org/wiki/History_of_the_Internet_in_Russia"
+              target="_blank" rel="noopener noreferrer" data-testid="source-link-wiki-history">Wikipedia — History of
+              the Internet in Russia<span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li class="sources__item"><a href="https://en.wikipedia.org/wiki/Internet_in_Russia" target="_blank"
+              rel="noopener noreferrer" data-testid="source-link-wiki-internet">Wikipedia — Internet in Russia<span
+                class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
+        <p class="data-status" id="data-status" data-testid="data-status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__word" aria-hidden="true">Runet <span>Rising</span></p>
+    <div class="site-footer__inner">
+      <p class="site-footer__course">CM1040 Web Development — End of term coursework</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" data-testid="back-to-top">&uarr;</button>
+  <script src="js/template.js"></script>
+  <script src="js/validator.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/motion3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
